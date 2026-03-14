@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso javascript</title>
+</head>
+<body>
+    <button onclick="acceso()">Preguntar Edad</button>
+    <button onclick="suma()">Suma</button>
+    <button onclick="login()">Login</button>
+    <button onclick="calculadoble()">Doble</button>
+    <button onclick="dicealineacion()">Alineación</button>
+    <button onclick="sumahasta()">Suma n primeros numeros</button>
+    <script>
+        // acceso(): alert y prompt, let, if.
+        function acceso() {
+            let edad=prompt("Dime la edad");
+            if (edad<18) {
+                alert("No puedes entrar")
+            } else{
+                alert("Bienvenid@ a mi pagina");
+            }
+        }
+        // suma(): vemos el operador + y la funcion parseInt
+        function suma() {
+            let X=prompt("Dime la X");
+            let Y=prompt("Dime la Y");
+            let suma=Number(X) + Number(Y);
+            prompt("la suma es " + suma);
+        }
+        // login: operador de relacion == y op. logico && (and)
+        function login() {
+            let usuario=prompt("Introduzca usuario");
+            let password=prompt("Introduzca contraseña");
+            if (usuario == "admin" || password=="1234") {
+                alert("Puedes acceder a la pagina");
+            } else {
+                alert("Acceso denegado, credenciales no validas");
+            }
+        }
+        // doble(): funcion con argumentos y devolucion de valores
+        function doble( n ) {
+            return n*2;
+        }
+        function calculadoble() {
+            let num=prompt("Dime un numero");
+            alert("El doble de " + num + " es " + doble(num));
+        }
+        // diceAlineacion(): Arrays
+        function dicealineacion() {
+            let alineacion = ['Benzema', 'Bale', 'Marcelo','Sergio Ramos'];
+            let posicion=prompt("Dime una posicion");
+            alert("En la posicion " + posicion + " juega " + alineacion[posicion]);
+        }
+        // sumahasta(): bucle for
+        function sumahasta() {
+            let num=prompt("hasta que numero quieres sumar");
+            let suma=0;
+            for (let i = 1; i<=num; i++) {
+                suma=suma+i;
+            }
+            alert("La suma de los " + num + " primeros numeros es " + suma);
+        }
+    </script>
+</body>
+</html>

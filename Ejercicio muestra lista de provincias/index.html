@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Provincias</title>
+    <script>
+        function eligeprovincia() {
+            var pais = document.getElementById("pais");
+            var provincia = document.getElementById("provincia");
+            if (pais.value == "España") {
+                provincia.style.visibility = "visible";
+            } else {
+                provincia.style.visibility = "hidden";
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>Provincias de envio</h1>
+    <label for="pais">Pais:</label>
+    <select name="pais" id="pais" onchange="eligeprovincia()">
+        <option value="destino">Elija Destino</option>
+        <option value="España">España</option>
+        <option value="Fuera">Fuera de España</option>
+    </select>
+    <select style="visibility: hidden;" name="provincia" id="provincia">
+        <option value="noseleccionado">Seleccione...</option>
+        <option value="cr">Ciudad Real</option>
+        <option value="ab">Albacete</option>
+        <option value="cu">Cuenca</option>
+        <option value="to">Toledo</option>
+        <option value="gu">Guadalajara</option>
+    </select>
+</body>
+</html>
